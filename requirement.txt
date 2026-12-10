@@ -1,4 +1,4 @@
 flask
 psutil
 reportlab
-gunicorn 
+gunicorn
